@@ -1,4 +1,6 @@
--- PROPOSAL ONLY. Do not run against a hosted project without owner approval.
+-- APPLIED WITH OWNER APPROVAL to pyartaewcshdbrpqxmxi.
+-- Recorded database migration: 20261106150903_harden_craneops_function_access.
+-- Do not run again on that project. Retained here for isolated regression tests.
 -- The Supabase CLI is unavailable here; after approval, use
 -- supabase migration new harden_function_access and copy this SQL into that file.
 -- Tested after the original migration in an isolated embedded PostgreSQL database.

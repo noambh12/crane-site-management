@@ -2,7 +2,7 @@
 
 A working English-language, responsive tower crane operations app built with **Next.js App Router, TypeScript, Tailwind CSS 4, Supabase Auth and PostgreSQL**. It connects to a real Supabase database; there is no demo-data mode. No deployment is configured or performed.
 
-For the existing CraneOps project and the pending security hardening proposal, follow [LOCAL_SETUP.md](LOCAL_SETUP.md). The proposal is tested in an isolated database; it must not be applied to the hosted project without owner approval.
+For the existing CraneOps project, follow [LOCAL_SETUP.md](LOCAL_SETUP.md) and [SUPABASE_STATUS.md](SUPABASE_STATUS.md). The owner-approved security hardening has been applied to the hosted project; do not rerun it. Further hosted changes still require approval.
 
 ### Private development preview
 

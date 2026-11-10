@@ -20,6 +20,8 @@ Copy the public key from Supabase Settings → API Keys. Never use secret/servic
 
 ## Database approval required
 
+**Current status:** the owner approved and the hosted project applied `20261106150903_harden_craneops_function_access`. Do not reapply the hardening proposal. See [SUPABASE_STATUS.md](SUPABASE_STATUS.md) for live validation and private-hosting status. The original preparation notes below explain the prior proposal workflow; they are not instructions to repeat the applied change.
+
 The active project already has the seven tables. **Do not rerun the original migration.**
 
 `supabase/proposals/harden_function_access.sql` is a tested proposal, not an automatically applied migration. The Supabase CLI was unavailable in the preparation environment. After the owner approves the SQL, use `supabase migration new harden_function_access`, copy the proposal into the generated file, and review/apply that migration once through the project's normal process. Keep `private` outside the Data API's exposed schemas.
